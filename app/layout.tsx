@@ -11,6 +11,17 @@ export const metadata: Metadata = {
   authors: [{ name: 'Indonesia Payments' }],
   viewport: 'width=device-width, initial-scale=1',
   robots: 'index, follow',
+  generator: 'Next.js',
+  applicationName: 'Indonesia Payments',
+  referrer: 'origin-when-cross-origin',
+  colorScheme: 'light',
+  creator: 'Indonesia Payments Team',
+  publisher: 'Indonesia Payments',
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
   openGraph: {
     title: '印尼支付网关接入指南2025 | OVO/DANA/GoPay全渠道解决方案',
     description: '专业印尼支付解决方案提供商，支持OVO、DANA、GoPay等主流钱包，覆盖2.7亿用户。提供API接入、技术支持、合规咨询一站式服务。',

@@ -1,0 +1,32 @@
+User-agent: *
+Allow: /
+
+# 优化搜索引擎抓取
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://indonesiapayments.com/sitemap.xml
+
+# 允许抓取的重要页面
+Allow: /
+Allow: /api/*
+
+# 禁止抓取的页面（如果有的话）
+Disallow: /admin/
+Disallow: /private/
+Disallow: /_next/
+Disallow: /api/auth/
+
+# 针对特定搜索引擎的优化
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# 百度搜索引擎（针对中文内容）
+User-agent: Baiduspider
+Allow: /
