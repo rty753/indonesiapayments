@@ -20,13 +20,14 @@ export default function Home() {
             </div>
             
             <div className="hidden md:flex items-center space-x-8">
+              <Link href="/payment-system" className="text-gray-700 hover:text-blue-600 transition-colors">印尼支付系统</Link>
               <Link href="#payment-methods" className="text-gray-700 hover:text-blue-600 transition-colors">支付方式</Link>
               <Link href="#features" className="text-gray-700 hover:text-blue-600 transition-colors">服务优势</Link>
               <Link href="#integration" className="text-gray-700 hover:text-blue-600 transition-colors">接入流程</Link>
               <Link href="#pricing" className="text-gray-700 hover:text-blue-600 transition-colors">费率说明</Link>
               <Link href="#faq" className="text-gray-700 hover:text-blue-600 transition-colors">常见问题</Link>
-              <Link 
-                href="https://t.me/zfxt5" 
+              <Link
+                href="https://t.me/zfxt5"
                 className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-2 rounded-full font-semibold hover:shadow-lg transition-all duration-200"
               >
                 立即咨询
@@ -44,13 +45,14 @@ export default function Home() {
           {isMenuOpen && (
             <div className="md:hidden py-4 border-t">
               <div className="flex flex-col space-y-4">
+                <Link href="/payment-system" className="text-gray-700 hover:text-blue-600">印尼支付系统</Link>
                 <Link href="#payment-methods" className="text-gray-700 hover:text-blue-600">支付方式</Link>
                 <Link href="#features" className="text-gray-700 hover:text-blue-600">服务优势</Link>
                 <Link href="#integration" className="text-gray-700 hover:text-blue-600">接入流程</Link>
                 <Link href="#pricing" className="text-gray-700 hover:text-blue-600">费率说明</Link>
                 <Link href="#faq" className="text-gray-700 hover:text-blue-600">常见问题</Link>
-                <Link 
-                  href="https://t.me/zfxt5" 
+                <Link
+                  href="https://t.me/zfxt5"
                   className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-2 rounded-full font-semibold text-center"
                 >
                   立即咨询
